@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://shiva.is-a.dev">
+    <img src="./assets/header-bar.svg" width="100%" alt="FOLIO/02 — @shivasukuna Full Stack AI Engineer" />
+  </a>
+</p>
 
-<!--
-**shivasukuna/shivasukuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://shiva.is-a.dev"><img src="./assets/hero-cover.svg" width="56%" alt="SHIVA — Building AI, Web &amp; Software Systems" /></a>&nbsp;<a href="https://shiva.is-a.dev"><img src="./assets/hero-index.svg" width="42.5%" alt="Full Stack AI Engineer — Designation &amp; System Index" /></a>
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://shiva.is-a.dev">
+    <img src="./assets/footer-bar.svg" width="100%" alt="FOLIO — Built with Astro by Shiva" />
+  </a>
+</p>
